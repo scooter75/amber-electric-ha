@@ -3,7 +3,7 @@
     "step": {
       "user": {
         "title": "Connect to Amber Electric",
-        "description": "Enter your Amber Electric API token generated from https://app.amber.com.au/developers",
+        "description": "Enter your Amber Electric API token generated from {api_url}",
         "data": {
           "api_key": "API Key",
           "state": "NEM State (for state-wide grid renewables)"
@@ -20,7 +20,7 @@
     },
     "error": {
       "cannot_connect": "Failed to connect to the Amber Electric API. Please try again.",
-      "invalid_auth": "Invalid API key. Generate a valid token at app.amber.com.au/developers.",
+      "invalid_auth": "Invalid API key. Generate a valid token at {api_url}.",
       "no_sites": "No active or pending electricity sites were found on this account.",
       "unknown": "Unexpected error occurred."
     },
